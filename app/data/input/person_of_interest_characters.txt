@@ -1,0 +1,7 @@
+id,name,last_name
+1,John,Reese
+2,Harold,Finch
+3,Sameen,Shaw
+4,Samantha,Groves
+5,Lionel,Fusco
+6,Jocelyn,Carter

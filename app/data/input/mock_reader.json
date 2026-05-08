@@ -1,0 +1,72 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Ana Souza",
+      "email": "ana.souza@example.com",
+      "active": true,
+      "created_at": "2026-03-20T10:15:00Z",
+      "roles": ["admin", "editor"],
+      "address": {
+        "street": "Rua das Flores, 123",
+        "city": "São Paulo",
+        "state": "SP",
+        "zip_code": "01000-000"
+      }
+    },
+    {
+      "id": 2,
+      "name": "Bruno Lima",
+      "email": "bruno.lima@example.com",
+      "active": false,
+      "created_at": "2026-03-18T14:30:00Z",
+      "roles": ["viewer"],
+      "address": {
+        "street": "Av. Central, 456",
+        "city": "Rio de Janeiro",
+        "state": "RJ",
+        "zip_code": "20000-000"
+      }
+    }
+  ],
+  "orders": [
+    {
+      "order_id": 1001,
+      "user_id": 1,
+      "status": "completed",
+      "total": 249.9,
+      "currency": "BRL",
+      "created_at": "2026-03-19T09:00:00Z",
+      "items": [
+        {
+          "product_id": "P001",
+          "product_name": "Teclado Mecânico",
+          "quantity": 1,
+          "unit_price": 199.9
+        },
+        {
+          "product_id": "P002",
+          "product_name": "Mouse Pad",
+          "quantity": 1,
+          "unit_price": 50.0
+        }
+      ]
+    },
+    {
+      "order_id": 1002,
+      "user_id": 2,
+      "status": "pending",
+      "total": 89.9,
+      "currency": "BRL",
+      "created_at": "2026-03-20T11:45:00Z",
+      "items": [
+        {
+          "product_id": "P003",
+          "product_name": "Headset",
+          "quantity": 1,
+          "unit_price": 89.9
+        }
+      ]
+    }
+  ]
+}
